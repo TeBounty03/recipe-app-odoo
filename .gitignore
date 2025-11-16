@@ -1,0 +1,35 @@
+# Dans D:\odoo-projects\recipe-app
+@"
+# Odoo
+*.pyc
+__pycache__/
+*.log
+*.pot
+*.csv.*
+*.egg-info/
+*.swp
+*.swo
+
+# Database
+*.dump
+*.backup
+*.zip
+
+# Environment
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+"@ | Out-File -FilePath ".gitignore" -Encoding utf8
